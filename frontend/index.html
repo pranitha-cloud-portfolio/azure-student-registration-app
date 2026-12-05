@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | ABC College</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ABC College</h1>
+        <p>Student Registration Portal</p>
+    </header>
+
+    <main class="container">
+        <section class="form-card">
+            <h2>Student Registration</h2>
+            <p class="subtitle">Please enter your details below.</p>
+
+            <form id="registrationForm">
+
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input
+                        type="text"
+                        id="studentName"
+                        name="studentName"
+                        placeholder="Enter student name"
+                        required
+                        minlength="2"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter email address"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input
+                        type="tel"
+                        id="mobile"
+                        name="mobile"
+                        placeholder="Enter 10-digit mobile number"
+                        pattern="[0-9]{10}"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">-- Select Course --</option>
+                        <option value="AWS">AWS Cloud Computing</option>
+                        <option value="DevOps">DevOps Engineering</option>
+                        <option value="Azure">Microsoft Azure</option>
+                        <option value="Kubernetes">Kubernetes</option>
+                        <option value="Terraform">Terraform</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="submitButton">
+                    Register Student
+                </button>
+
+            </form>
+
+            <div id="result" class="result" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>ABC College | Student Registration Portal</p>
+        <p>Powered by Microsoft Azure</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
